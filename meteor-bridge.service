@@ -1,0 +1,19 @@
+[Unit]
+# Meteor Client / Minecraft 的 SOCKS -> DevSidecar HTTP 代理桥
+Description=SOCKS to DevSidecar HTTP CONNECT bridge (for Meteor Client)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/mc-socks-bridge
+# 如果 python 不在 /usr/bin/python3，改成 which python3 的结果
+ExecStart=/usr/bin/python3 %h/mc-socks-bridge/socks2http.py --listen 127.0.0.1 --port 1080
+Restart=on-failure
+RestartSec=3
+# 让日志进 journal，方便 journalctl --user -u meteor-bridge -f 查看
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,9 @@
+08:49:25 INFO    SOCKS 监听 127.0.0.1:1080  ->  HTTP 代理 127.0.0.1:31181
+08:49:25 INFO    Meteor Client 配置：Proxy 模块 -> Type=SOCKS5，Host=127.0.0.1，Port=1080
+08:49:27 INFO    127.0.0.1:56372 -> mc.hypixel.net:25565  tunnel open
+08:49:27 INFO    127.0.0.1:56380 -> mc.hypixel.net:25565  tunnel open
+08:49:34 INFO    SOCKS 监听 127.0.0.1:1080  ->  HTTP 代理 127.0.0.1:31181
+08:49:34 INFO    Meteor Client 配置：Proxy 模块 -> Type=SOCKS5，Host=127.0.0.1，Port=1080
+08:49:36 INFO    127.0.0.1:54058 -> speed.cloudflare.com:443  tunnel open
+08:50:32 ERROR   已经有一个桥在监听端口 1080（锁文件 /home/usernameless/mc-socks-bridge/.bridge-1080.lock）。
+08:50:32 ERROR   如确认没有实例在跑，删除该锁文件后重试；或换端口：-p 1081
